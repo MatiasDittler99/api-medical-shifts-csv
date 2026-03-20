@@ -1,0 +1,3 @@
+id,dni,nombre,apellido,matricula,telefono,email,habilitado
+1,2851008493943 25,Clarisse,Dubois,polska,02-40-74-94-57,clarisse.dubois@example.com,True
+2,12345678,John,Does,potasio,03-41-73-95-56,john.doe@example.com,False
